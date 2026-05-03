@@ -3,33 +3,20 @@ import ExperienceMain from "../components/experience/ExperienceMain";
 export default function Experience() {
     const experienceData = [
         {
-            period: "2023 - Present",
+            period: "2025 - Present",
             location: "Lahore, Pakistan (Hybrid)",
-            company: "elGrocer by Etisalat",
-            role: "Sr. Software Engineer - Web",
-            description: "As a Senior Software Engineer - Web, I lead the development of scalable, high-performance web applications using HTML, CSS, JavaScript, Java, Python, and modern web frameworks. I architect and implement clean, maintainable code while optimizing application performance, security, and user experience across platforms and devices."
-        },
-        {
-            period: "2022 - 2023",
-            location: "Lahore, Pakistan",
-            company: "Ozi Technology",
-            role: "Sr. Software Engineer - Web",
-            description: "As a Senior Software Engineer - Web, I lead the development of scalable, high-performance web applications using HTML, CSS, JavaScript, Java, Python, and modern web frameworks. I architect and implement clean, maintainable code while optimizing application performance, security, and user experience across platforms and devices."
-        },
-        {
-            period: "2021 - 2022",
-            location: "Lahore, Pakistan (Hybrid)",
-            company: "Digital Logic",
-            role: "Full Stack Developer",
-            description: "Focused on building robust backend services and interactive frontend components. Specialized in React and Node.js ecosystems to deliver end-to-end solutions for various clients."
-        },
-        {
-            period: "2020 - 2021",
-            location: "Lahore, Pakistan",
-            company: "Software Solutions",
+            company: "Hawknest Labs",
             role: "Web Developer",
-            description: "Developed and maintained responsive websites and web applications. Collaborated with designers and project managers to ensure high-quality delivery."
-        }
+            description: "As a React Developer, I develop modern, scalable web applications using React on the frontend and Node.js with PostgreSQL on the backend. I design and implement efficient APIs, manage databases, and ensure clean, maintainable code with a strong focus on performance, security, and user experience."
+        },
+        {
+            period: "2025 - 2025",
+            location: "Remote",
+            company: "Cortexis ",
+            role: "Web Developer",
+            description: "As a Web Developer, I am responsible for the development of scalable, high-performance web applications using HTML, CSS, JavaScript, Java, Python, and modern web frameworks. I architect and implement clean, maintainable code while optimizing application performance, security, and user experience across platforms and devices."
+        },
+       
     ];
 
     return (

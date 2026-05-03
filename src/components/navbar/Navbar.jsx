@@ -11,6 +11,7 @@ export default function Navbar({ logo, links }) {
   return (
     <nav className="navbar mt-6">
       <a href="#home" className="navbar-logo">
+        <img src="/s-logo.png" alt="Logo" className="navbar-logo-img" />
         {logo} <span className="navbar-logo-dot">.</span>
       </a>
 

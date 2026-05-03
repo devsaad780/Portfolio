@@ -4,7 +4,7 @@ import './Projects.css';
 import hawknest from '../assets/hawknest.svg';
 import adminPanel from '../assets/adminpannel.svg';
 import portfolioWebsite from '../assets/portfoliowebsite.svg';
-import ecommerce from '../assets/ecommerce.svg';
+import ecommerce from '../assets/travaltriber.png';
 import website from '../assets/website.svg';
 
 const Projects = () => {
@@ -39,37 +39,37 @@ const Projects = () => {
             title: "Hawknest",
             description: "A specialized platform for hawk monitoring and management (Placeholder description).",
             image: hawknest,
-            link: "https://hawknest.com"
+            link: "https://www.hawknestlabs.com/"
         },
         {
-            title: "Admin Panel",
-            description: "Comprehensive administrative dashboard for managing site content and users.",
+            title: "Law Help and Associates",
+            description: "Comprehensive administrative dashboard and landing page for law help and associates.",
             image: adminPanel,
-            link: "https://admin-panel.com"
+            link: "https://lawhelpassociates.com/"
         },
         {
             title: "Portfolio Website",
             description: "Personal portfolio showcasing professional skills and high-quality projects.",
             image: portfolioWebsite,
-            link: "https://waleedhassan.com"
+            link: "https://waleed055.github.io/portfolio-uiux/"
         },
         {
-            title: "E-commerce",
-            description: "Full-featured online store with complex layout and payment integration.",
+            title: "Traval Triber",
+            description: "Social based application for tour guides, travelers, and vacationers.",
             image: ecommerce,
-            link: "https://ecommerce-store.com"
+            link: "https://traveltriber.com/"
         },
         {
-            title: "Website",
-            description: "Modern, responsive website with dynamic content and animations.",
-            image: website,
-            link: "https://website.com"
+            title: "Portfolio Website",
+            description: "Personal portfolio showcasing professional skills and high-quality projects.",
+            image: portfolioWebsite,
+            link: "https://waleed055.github.io/portfolio-uiux/"
         },
-         {
-            title: "Website",
+        {
+            title: "Fine LPG",
             description: "Modern, responsive website with dynamic content and animations.",
             image: website,
-            link: "https://website.com"
+            link: "https://www.finelpg.com/"
         }
     ];
 

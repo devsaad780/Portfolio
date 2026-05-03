@@ -2,7 +2,7 @@ import bgLines from "../assets/backgroudlines.svg";
 import Navbar from "../components/navbar/Navbar";
 import StatCard from "../components/statcard/StatCard";
 import "./Home.css";
-import profileImg from "../assets/cover image 1.svg";
+import profileImg from "../assets/Saad profile 1.png";
 import facebookIcon from "../assets/facebook.svg";
 import instagramIcon from "../assets/instagram.svg";
 import linkedinIcon from "../assets/linkedin .svg";
@@ -19,10 +19,10 @@ export default function Home() {
 
 
     const socialLinks = [
-        { icon: facebookIcon, url: "https://www.facebook.com/waleed.hassan.96995238", alt: "Facebook" },
-        { icon: instagramIcon, url: "https://www.instagram.com/waleeed_hasssan/", alt: "Instagram" },
-        { icon: linkedinIcon, url: "https://www.linkedin.com/in/waleed-hassan-b211901bb/", alt: "LinkedIn" },
-        { icon: githubIcon, url: "https://github.com/Waleed055", alt: "GitHub" },
+        { icon: facebookIcon, url: "https://www.facebook.com/saad.sheikh.399432", alt: "Facebook" },
+        { icon: instagramIcon, url: "https://www.instagram.com/sheikh_114/", alt: "Instagram" },
+        { icon: linkedinIcon, url: "https://www.linkedin.com/in/muhammad-saad-5a772a323/?skipRedirect=true", alt: "LinkedIn" },
+        { icon: githubIcon, url: "https://github.com/devsaad780", alt: "GitHub" },
     ];
 
     return (
@@ -32,7 +32,7 @@ export default function Home() {
                 <img src={bgLines} alt="Background Lines" />
             </div>
 
-            <Navbar logo="Waleed Hassan" links={navLinks} />
+            <Navbar logo="Saad Akram" links={navLinks} />
 
             <main className="main-content">
                 <div className="content-grid mt-35">
@@ -40,7 +40,7 @@ export default function Home() {
                     <div className="left-column">
                         <div className="INFO">
                             <h2 className="job-title">
-                                Sr. Software Engineer
+                                Jr. Software Engineer
                             </h2>
                             <h1 className="headline">
                                 {"Hello I'm".split("").map((letter, index) => (
@@ -49,7 +49,7 @@ export default function Home() {
                                     </span>
                                 ))}
                                 <br />
-                                {"Waleed Hassan".split("").map((letter, index) => (
+                                {"SAAD AKRAM".split("").map((letter, index) => (
                                     <span key={index} className="letter name-gradient">
                                         {letter === " " ? "\u00A0" : letter}
                                     </span>
@@ -84,12 +84,12 @@ export default function Home() {
 
                         <div className="stats-wrapper">
                             <StatCard
-                                value="7"
+                                value="1"
                                 label="Years of"
                                 description="experience"
                             />
                             <StatCard
-                                value="60+"
+                                value="7+"
                                 label="Projects worked"
                                 description="on"
                             />
@@ -103,7 +103,7 @@ export default function Home() {
                                 <div className="profile-placeholder">
                                     <img
                                         src={profileImg}
-                                        alt="Waleed Hassan"
+                                        alt="Saad Akram"
                                         className="profile-image" />
                                 </div>
                             </div>
